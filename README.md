@@ -21,5 +21,5 @@ The following critical vulnerabilities were identified and remediated during the
 | **Malware Defense** | No Malware/Rootkit scanner | CIS 3.x | Installed and configured `rkhunter` | ✅ Fixed |
 
 ## 📂 Project Artifacts
-* [📑 View Full Audit & Remediation Report (PDF)](./RHEL9_Compliance_Audit_Report.pdf)
+* [📑 View Full Audit & Remediation Report (PDF)]([./RHEL9_Compliance_Audit_Report.pdf](https://github.com/Isuru-Udana-Pinthu/rel-cis-compliance-audit/blob/ffc1a0ca787d36ce8d87444230d2d3caa3e22208/REL%20CIS%20Complience%20Audit%20Report.pdf))
 * [📸 View Terminal Evidence & Screenshots](./Evidence_Screenshots)
