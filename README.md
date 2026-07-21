@@ -4,6 +4,15 @@
 
 > **Overview:** This project demonstrates a practical Governance, Risk, and Compliance (GRC) audit on a local Red Hat Enterprise Linux (RHEL 9) environment. The assessment was conducted using the **Lynis** auditing tool to identify misconfigurations and enforce hardening strategies aligned with **CIS (Center for Internet Security)** standards.
 
+## 📈 Audit Results: Before & After Remediation
+Here is the visual proof of the system's security posture improvement after applying the CIS Benchmark remediations:
+
+| Before Remediation (Score: 64) | After Remediation (Score: 66) |
+| :---: | :---: |
+| <img src="./Evidence_Screenshots/baseline_score_64.png" width="400"> | <img src="./Evidence_Screenshots/remediated_score_66.png" width="400"> |
+
+*(Note: The full terminal outputs and remediation evidence are available in the artifacts section below).*
+
 ## 🛠️ Audit Methodology & Lifecycle
 1. **Initial Assessment:** Executed a baseline system audit to identify security gaps (`Hardening Index: 64`).
 2. **Gap Analysis:** Mapped identified vulnerabilities to industry-standard CIS Benchmarks.
@@ -21,5 +30,5 @@ The following critical vulnerabilities were identified and remediated during the
 | **Malware Defense** | No Malware/Rootkit scanner | CIS 3.x | Installed and configured `rkhunter` | ✅ Fixed |
 
 ## 📂 Project Artifacts
-* [📑 View Full Audit & Remediation Report (PDF)](./REL CIS Complience Audit Report.pdf)
+* [📑 View Full Audit & Remediation Report (PDF)](./REL%20CIS%20Compliance%20Audit%20Report.pdf)
 * [📸 View Terminal Evidence & Screenshots](./Evidence_Screenshots)
